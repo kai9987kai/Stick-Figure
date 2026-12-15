@@ -47,6 +47,20 @@ The supplied Chromium/Playwright results record 56 legacy checks, 43 new checks,
 
 These are recorded local test results, not GitHub Actions results. Exact public-state comparisons are not proof of pixel-level parity or universal regression freedom. Root choreography is kinematic; the optimiser is a numerical candidate search, not a trained model.
 
+### Reproduce locally
+
+Install Python 3, Chromium (the scripts default to `/usr/bin/chromium`), Playwright and BeautifulSoup4.
+
+```bash
+python -m pip install playwright beautifulsoup4
+python evolution-v4/build.py
+python evolution-v4/test_v3_compat.py
+python evolution-v4/test_v4.py
+python evolution-v4/test_parity.py
+```
+
+The build script writes the standalone HTML in the repository root. The browser tests regenerate the three result JSON files and desktop, mobile and motion-analysis screenshots inside `evolution-v4/`. The original screenshots and distribution ZIP are not included in this source publication. The published source and original recorded results are byte-verified against the local v4 package.
+
 ## Repository layout
 
 - `index.html` — primary v4 application and static entry point.
