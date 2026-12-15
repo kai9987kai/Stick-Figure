@@ -1,0 +1,23 @@
+<div class="card studio-details v4-card"><details open><summary>Motion library & sequence composer</summary>
+<div class="hint">Store independent clips, arrange a multi-shot sequence, crossfade, preview or bake to the original custom track.</div>
+<div class="grid2"><div><label for="v4ClipName">Clip name</label><input id="v4ClipName" type="text" maxlength="60" value="Motion 1"></div><div><label for="v4Bank">Motion library</label><select id="v4Bank"></select></div></div>
+<div class="btns"><button id="v4Store" class="btn-good">Store active motion</button><button id="v4Recall">Recall to custom</button><button id="v4Delete">Delete clip</button></div>
+<div class="grid2"><div><label for="v4ShotLength">Shot duration (s)</label><input id="v4ShotLength" type="number" min=".1" max="20" step=".1" value="1"></div><div><label for="v4Fade">Crossfade (s)</label><input id="v4Fade" type="number" min="0" max="5" step=".05" value=".2"></div></div>
+<div class="btns"><button id="v4Append">Add selected clip</button><button id="v4Up">Move up</button><button id="v4Down">Move down</button><button id="v4Remove">Remove shot</button><button id="v4Clear">Clear sequence</button></div>
+<select id="v4Sequence" size="4" aria-label="Sequence shots"></select><div id="v4SequenceInfo" class="hint"></div>
+<div class="btns"><button id="v4Preview" class="btn-good">Preview sequence</button><button id="v4Stop">Exit preview</button><button id="v4Bake">Bake sequence</button></div>
+</details></div>
+<div class="card studio-details v4-card"><details><summary>Motion processing & trajectory analysis</summary>
+<div class="grid2"><div><label for="v4Samples">Resample points</label><input id="v4Samples" type="number" min="8" max="240" step="1" value="60"></div><div><label for="v4Strength">Smoothing strength</label><input id="v4Strength" type="range" min="0" max="1" step=".05" value=".5"></div></div>
+<div class="grid2"><div><label for="v4Channel">Graph channel</label><select id="v4Channel"><option value="head">Head</option><option value="lhand">Left hand</option><option value="rhand">Right hand</option><option value="lfoot">Left foot</option><option value="rfoot">Right foot</option></select></div><div><label for="v4Process">Operation</label><select id="v4Process"><option value="smooth">Low-pass smoothing</option><option value="reverse">Reverse time</option><option value="mirror">Mirror anatomy</option><option value="resample">Uniform resampling</option><option value="optimize">Search smoothing candidates</option></select></div></div>
+<div class="btns"><button id="v4Analyze">Analyze motion</button><button id="v4Apply" class="btn-good">Apply to custom track</button><button id="v4Report">Export analysis JSON</button></div>
+<svg id="v4Graph" viewBox="0 0 320 110" role="img" aria-label="Relative target X and Y trajectories" class="v4-graph"></svg><div id="v4Analysis" class="status" aria-live="polite">Analyze an active clip to inspect its target trajectory.</div>
+<div class="hint">Cyan = X, amber = Y; shared pixel scale. Search minimises a weighted discrete curvature and fidelity objective, not a learned or physical motion model.</div>
+</details></div>
+<div class="card studio-details v4-card"><details><summary>Root motion & live telemetry</summary>
+<label><span>Enable root choreography</span><input id="v4Root" type="checkbox"></label>
+<div class="grid2"><div><label for="v4RootTravel">Horizontal travel (px)</label><input id="v4RootTravel" type="range" min="0" max="220" step="1" value="90"></div><div><label for="v4RootLift">Vertical lift (px)</label><input id="v4RootLift" type="range" min="0" max="100" step="1" value="35"></div></div>
+<label for="v4RootMode">Trajectory</label><select id="v4RootMode"><option value="shuttle">Shuttle</option><option value="arc">Jump arc</option><option value="travel">One-way travel</option></select>
+<label><span>Record solved-joint telemetry</span><input id="v4Telemetry" type="checkbox"></label><div class="btns"><button id="v4TraceClear">Clear telemetry</button><button id="v4TraceExport">Solved-joint CSV</button><button id="v4SaveExtended" class="btn-good">Save extended project</button><button id="v4LegacySave">Save v3-compatible project</button></div>
+<div id="v4TraceInfo" class="hint">0 samples</div><div class="hint">Root choreography is kinematic; target processing and sequence baking exclude root trajectories. Telemetry records actual solved canvas-space joints at up to 30 Hz, capped at 3,600 samples.</div>
+</details></div>

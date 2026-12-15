@@ -1,0 +1,30 @@
+{
+  "scenarios": 24,
+  "state_snapshots": 96,
+  "checks": [
+    "flat/idle/enhanced=False",
+    "flat/idle/enhanced=True",
+    "flat/walk/enhanced=False",
+    "flat/walk/enhanced=True",
+    "flat/custom/enhanced=False",
+    "flat/custom/enhanced=True",
+    "wave/idle/enhanced=False",
+    "wave/idle/enhanced=True",
+    "wave/walk/enhanced=False",
+    "wave/walk/enhanced=True",
+    "wave/custom/enhanced=False",
+    "wave/custom/enhanced=True",
+    "steps/idle/enhanced=False",
+    "steps/idle/enhanced=True",
+    "steps/walk/enhanced=False",
+    "steps/walk/enhanced=True",
+    "steps/custom/enhanced=False",
+    "steps/custom/enhanced=True",
+    "noise/idle/enhanced=False",
+    "noise/idle/enhanced=True",
+    "noise/walk/enhanced=False",
+    "noise/walk/enhanced=True",
+    "noise/custom/enhanced=False",
+    "noise/custom/enhanced=True"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "browser": "Chromium via Playwright",
+  "checks_passed": 56,
+  "checks": [
+    "All 55 original DOM IDs preserved",
+    "Unique DOM IDs",
+    "Original automation hooks present",
+    "Original state schema preserved",
+    "Single-frame step advances paused time",
+    "Paused timeline is stationary",
+    "Playback advances",
+    "Duration-aware clock",
+    "Once mode stops at endpoint",
+    "Ping-pong reverses at endpoint",
+    "Terrain flat yields finite valid skeleton",
+    "Terrain wave yields finite valid skeleton",
+    "Terrain steps yields finite valid skeleton",
+    "Terrain noise yields finite valid skeleton",
+    "Possession targets persist on idle",
+    "Pointer drag updates possessed hand",
+    "Beat reactor retained",
+    "COM toggle retained",
+    "Original style generator retained",
+    "Original v2 export preserved",
+    "Clear custom keys",
+    "Undo restores original keys",
+    "Redo clears again",
+    "Original v2 timeline re-imports",
+    "Malformed import leaves existing data intact",
+    "Legacy recording captures samples",
+    "Synthesized run",
+    "Synthesized dance",
+    "Synthesized jump",
+    "Synthesized wave",
+    "Synthesized crouch",
+    "Synthesized skate",
+    "Synthesized punch",
+    "Synthesized balance",
+    "Key coordinates/time editable",
+    "Key duplication at playhead",
+    "Selected key deletion",
+    "Pose stored",
+    "Stored pose enters possession",
+    "Upper body blend preserves feet",
+    "Bake layer writes custom clip",
+    "Finite sample linear",
+    "Finite sample hold",
+    "Finite sample cubic",
+    "Finite sample smooth",
+    "Enhanced rig retains exact limb lengths",
+    "Project settings and keys round-trip",
+    "Built-in solver suite 11/11",
+    "projectSave downloads .json",
+    "timelineDownload downloads .json",
+    "csvExport downloads .csv",
+    "pngExport downloads .png",
+    "Video export produces a media file",
+    "Mobile viewport has no horizontal overflow",
+    "Mobile canvas usable",
+    "No uncaught browser exceptions"
+  ],
+  "solver": {
+    "passed": 11,
+    "total": 11,
+    "maxLegacyBoneError": 7.105427357601002e-14,
+    "maxEnhancedBoneError": 1.4210854715202004e-14,
+    "results": [
+      {
+        "name": "Legacy unequal-length IK preserves bones",
+        "pass": true
+      },
+      {
+        "name": "Articulated IK preserves bones",
+        "pass": true
+      },
+      {
+        "name": "Seeded synthesis reproducible",
+        "pass": true
+      },
+      {
+        "name": "Seed changes synthesis",
+        "pass": true
+      },
+      {
+        "name": "v2 timeline accepted",
+        "pass": true
+      },
+      {
+        "name": "Malformed timeline rejected",
+        "pass": true
+      },
+      {
+        "name": "smooth interpolation finite",
+        "pass": true
+      },
+      {
+        "name": "linear interpolation finite",
+        "pass": true
+      },
+      {
+        "name": "hold interpolation finite",
+        "pass": true
+      },
+      {
+        "name": "cubic interpolation finite",
+        "pass": true
+      },
+      {
+        "name": "Current skeleton finite",
+        "pass": true
+      }
+    ]
+  },
+  "runtime_errors": []
+}
